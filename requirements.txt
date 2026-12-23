@@ -1,0 +1,6 @@
+pandas
+pyarrow
+plotly
+requests
+streamlit
+pytest
